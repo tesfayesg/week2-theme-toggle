@@ -29,4 +29,4 @@ Prompts included requests to:
 
 ## Live Website
 
-The live website link will be added after deployment.
+https://tesfayesg.github.io/week2-theme-toggle/
