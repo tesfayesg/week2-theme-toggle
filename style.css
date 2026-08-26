@@ -1,0 +1,93 @@
+/* Apply border-box sizing to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Page styling (Light Mode by default) */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+/* Center card */
+.card {
+    padding: 2rem;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Heading */
+h1 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* Paragraph */
+p {
+    color: #555;
+}
+
+/* Button */
+button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #555;
+}
+
+/* Smooth transitions */
+body,
+.card,
+h1,
+p,
+button {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+/* ===========================
+   DARK MODE
+   =========================== */
+
+body.dark-mode {
+    background-color: #1f1f1f;
+}
+
+body.dark-mode .card {
+    background-color: #333;
+}
+
+body.dark-mode h1 {
+    color: #f4f4f4;
+}
+
+body.dark-mode p {
+    color: #dddddd;
+}
+
+body.dark-mode button {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+body.dark-mode button:hover {
+    background-color: #dddddd;
+}
+
